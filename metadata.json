@@ -1,0 +1,6 @@
+{
+  "name": "LiveFrame Studio",
+  "description": "Turn any video into a TikTok-ready Live Photo — freeze a key frame, craft smooth motion loops, boomerang or cinemagraphs, and export vertical 9:16 video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

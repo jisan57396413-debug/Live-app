@@ -1,0 +1,8 @@
+{
+  "appId": "com.liveframe.studio",
+  "appName": "LiveFrame Studio",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
